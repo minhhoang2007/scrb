@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Kết quả tải về (tạo lúc chạy, không cần đưa lên git)
+downloads/
+
+# Hệ điều hành
+.DS_Store
